@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">BakoShop</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#" onclick="openSection('home')">Home</a></li>
+        <li><a href="#" onclick="openSection('about')">About</a></li>
+        <li><a href="#" onclick="openSection('product')">Product</a></li>
+        <li><a href="#" onclick="openSection('promo')">Promo</a></li>
+        <li><a href="#" onclick="openSection('inquiry')">Inquiry</a></li>
+        <li><a href="#" onclick="openSection('order')">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1> Home</h1>
+    <h3>Best Products, Best Prices</h3>
+    <p>Shop your home items online</p>
+    <button>Shop Now</button>
+  </section>
+
+  <section id="about" class="hero">
+  <h2>About Us</h2>
+  <p>BakoShop offers quality products at affordable prices.</p>
+  <p>Where you can find the best affordable prices you can get in the entire market</p>
+  </section>
+
+   <section id="product" class="hero">
+  <h2>Products</h2>
+  </section>
+
+
+  <section id="promo" class="hero">
+  <h2>Promos</h2>
+  <p>🔥 Big discounts coming soon!</p>
+  </section>
+
+  <section id="inquiry" class="hero">
+  <h2>Inquiry</h2>
+  <p>Email us at ragasjames29@gmail.com</p>
+  </section>
+
+  <section id="order" class="hero">
+  <h2>Order</h2>
+  <p>Place your order now!</p>
+ </section>
+ 
+
+
+  <section class="products">
+    <div class="product-card">
+      <img src="images\img1.jpg" alt="Product">
+      <h3>Kitchen Cabinet Organizer</h3>
+      <p>₱2,799</p>
+      <button onclick="openOrder()" class="addToCart">Order Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images\img2.jpeg">
+      <h3>Rice Cooker</h3>
+      <p>₱1,299</p>
+      <button onclick="openOrder()" class="addToCart">Order Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images\img3.jpeg">
+      <h3>Floating Shelves</h3>
+      <p>₱799</p>
+      <button onclick="openOrder()" class="addToCart">Order Now</button>
+    </div>
+    
+    <div class="product-card">
+     <img src="images\img4.jpeg">
+     <h3>Wall Clock</h3>
+     <p>₱699</p>
+     <button onclick="openOrder()" class="addToCart">Order Now</button>
+    </div>
+    
+    <div class="product-card">
+  <img src="images\img5.jpeg">
+  <h3>Ergonomic Office Chair</h3>
+  <p>₱999</p>
+  <button onclick="openOrder()" class="addToCart">Order Now</button>
+</div>
+
+<div class="product-card">
+  <img src="images\img6.jpg">
+  <h3>Electric Fan</h3>
+  <p>₱799</p>
+  <button onclick="openOrder()" class="addToCart">Order Now</button>
+</div>
+
+<div class="product-card">
+  <img src="images\img7.jpeg">
+  <h3>Pillow</h3>
+  <p>₱199</p>
+  <button onclick="openOrder()" class="addToCart">Order Now</button>
+</div>
+
+<div class="product-card">
+  <img src="images\img8.jpeg">
+  <h3>Blanket</h3>
+  <p>₱399</p>
+  <button onclick="openOrder()" class="addToCart">Order Now</button>
+</div>
+<div class="product-card">
+  <img src="images\img9.jpg">
+  <h3>Room Humidifier</h3>
+  <p>₱999</p>
+  <button onclick="openOrder()" class="addToCart">Order Now</button>
+</div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 BakoShop. All rights reserved.</p>
+  </footer>
+
+    <div id="orderModal" class="modal">
+    <div class="modal-content">
+      <h2>Order Added</h2>
+      <p>Your item is on the way</p>
+      <button id="doneButton">Done</button>
+  </div>
+</div>
+
+
+  <div id="popup">
+  <h3>Enter Contact Info</h3>
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="Address" required>
+    <button id="closeOrder">Save</button>
+  </div>
+  <script src="web.js"></script>
+</body>
+</html>
